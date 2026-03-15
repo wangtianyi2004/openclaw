@@ -35,6 +35,7 @@ export type DiagnosticUsageEvent = DiagnosticBaseEvent & {
   };
   costUsd?: number;
   durationMs?: number;
+  messageId?: number | string;
 };
 
 export type DiagnosticWebhookReceivedEvent = DiagnosticBaseEvent & {
