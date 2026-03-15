@@ -572,6 +572,7 @@ export async function runReplyAgent(params: {
         },
         costUsd,
         durationMs: Date.now() - runStartedAt,
+        messageId: sessionCtx.MessageSidFull ?? sessionCtx.MessageSid,
       });
     }
 
